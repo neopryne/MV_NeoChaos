@@ -3,6 +3,8 @@
 <FTL>
 	<mod:findLike type="scripts">
 		<mod-append:script>data/chaos_v2_scripts/init.lua</mod-append:script>
+		<mod-append:script>data/chaos_v2_scripts/boons.lua</mod-append:script>
+		<mod-append:script>data/chaos_v2_scripts/bindings.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/contract_terms.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/signature.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/contract_ui.lua</mod-append:script>
@@ -10,3 +12,17 @@
 </FTL>
 
 <customTextStyle enabled="true"/>
+
+
+<aug name="EXAMPLE_AUG">
+	<statBoosts>
+		<statBoost name="repairSpeed">
+			<boostType>MULT</boostType>
+			<amount>1.2</amount>
+			<shipTarget>ALL</shipTarget>
+			<crewTarget>ALLIES</crewTarget>
+			<priority>0</priority>
+			<whiteList load="LIST_CREW_ENGI" />
+		</statBoost>
+	</statBoosts>
+</aug>
