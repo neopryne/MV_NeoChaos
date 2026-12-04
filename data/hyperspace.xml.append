@@ -5,6 +5,7 @@
 		<mod-append:script>data/chaos_v2_scripts/init.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/boons.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/bindings.lua</mod-append:script>
+		<mod-append:script>data/chaos_v2_scripts/empowered_names.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/contract_terms.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/signature.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/contract_ui.lua</mod-append:script>

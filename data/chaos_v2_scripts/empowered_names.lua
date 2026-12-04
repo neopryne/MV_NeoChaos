@@ -16,7 +16,8 @@ loading this will be annoying-- span multiple files.
 local lwl = mods.lightweight_lua
 
 local nc = mods.neo_chaos
-nc.names = {}
+nc.Names = {}
+local Names = nc.Names
 
 -- --These todo merge these.
 -- local OBLIGATION_SPECIAL_NAMED = {{name="Gabe", description="Shield charge rate -100%, 50% ion resist.",
@@ -109,10 +110,10 @@ local NAME_NAI = {names={"nai", "naimeron"}, lua=registerNaiCode, message="I see
 local NAME_TYRDEO = {names={"tyrdeo"}, lua=registerTyrdeoCode, onSign=onSignTyrdeo, message="I can trust you with this then, right?  I know we'd both be utterly devastated if anything were to happen to him.", description="Tyrdeo's bird joins your crew.  If it perishes, so do you."}
 local NAME_GNOME = {names={"chompski"}, onSign=onSignGnome, message="Oh, having fond memories of our previous dalliances are we? That can be arranged.", description="It's a little gnome!"}
 
-nc.names.EMPOWERED_NAMES = {NAME_A55H0L3, NAME_ASSHOLE, NAME_NAI, NAME_TYRDEO, NAME_GNOME}
+nc.Names.EMPOWERED_NAMES = {NAME_A55H0L3, NAME_ASSHOLE, NAME_NAI, NAME_TYRDEO, NAME_GNOME}
 
-function nc.names.getNameDefinition(nameString)
-        for _,nameDefinition in ipairs(nc.names.EMPOWERED_NAMES) do
+function Names.getNameDefinition(nameString)
+        for _,nameDefinition in ipairs(Names.EMPOWERED_NAMES) do
         for _,name in ipairs(nameDefinition.names) do
             if nameString:lower() == name then
                 return nameDefinition
@@ -123,7 +124,7 @@ function nc.names.getNameDefinition(nameString)
 end
 
 --Called once per run, when you sign your name on the initial contract.
-function nc.names.onSign(name)
+function Names.onSign(name)
     lwl.persistString("NC_SIGNATURE_NAME", name, false)
     local empowered = nc.getNameDefinition(name)
     if not empowered then return end
@@ -139,7 +140,7 @@ function nc.names.onSign(name)
 end
 
 
-function nc.names.loadName(name)
+function Names.loadName(name)
     --Get the saved name, saved with lwl string save utils.
     local empowered = nc.getNameDefinition(name)
     if not empowered then return end

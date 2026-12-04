@@ -5,6 +5,7 @@
 
 local lwl = mods.lightweight_lua
 local lwui = mods.lightweight_user_interface
+local lwst = mods.lightweight_stable_time
 local nc = mods.neo_chaos
 
 local mLeftMouseClicked = false
