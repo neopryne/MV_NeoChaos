@@ -27,3 +27,116 @@
 		</statBoost>
 	</statBoosts>
 </aug>
+
+
+<aug name="NC_SHIELD_CHARGE_DOWN">
+	<function name="EXPLOSIVE_REPLICATOR" value="0.25" stackable="true" warning="false" />
+	<icon>icon_greenhouse</icon>
+</aug>
+
+<aug name="NC_EVASION_DOWN">
+	<function name="EXPLOSIVE_REPLICATOR" value="0.15" stackable="true" warning="false" />
+	<icon>icon_greenhouse</icon>
+</aug>
+
+<aug name="NC_REPLICATOR_30">
+	<function name="EXPLOSIVE_REPLICATOR" value="0.30" stackable="true" warning="false" />
+	<icon>icon_greenhouse</icon>
+</aug>
+
+
+<aug name="NC_SELF_MADNESS">
+	<statBoosts>
+		<statBoost name="repairSpeed">
+			<boostType>MULT</boostType>
+			<amount>1.2</amount>
+			<shipTarget>ALL</shipTarget>
+			<crewTarget>ALLIES</crewTarget>
+			<priority>0</priority>
+			<whiteList load="LIST_CREW_ENGI" />
+		</statBoost>
+	</statBoosts>
+</aug>
+
+
+<aug name="UPG_ENGINES_PERFORMANCE">
+	<function name="FTL_BOOSTER" value="0.30" useForReqs="true" />
+	<icon>icon_engineboost</icon>
+</aug>
+<aug name="UPG_SHIELD_ION">
+	<function name="ION_ARMOR" value="0.50" useForReqs="true" />
+	<icon>icon_ionarmor</icon>
+</aug>
+<aug name="UPG_SHIELDS_PERFORMANCE">
+	<function name="SHIELD_RECHARGE" value="0.17" useForReqs="true" />
+	<icon>icon_shieldboost</icon>
+</aug>
+<aug name="UPG_WEAPONS_PERFORMANCE">
+	<function name="AUTO_COOLDOWN" value="0.10" useForReqs="true" />
+	<icon>icon_weaponboost</icon>
+</aug>
+<aug name="UPG_CLOAK_FIRE">
+	<function name="CLOAK_FIRE" value="1" useForReqs="true" />
+	<icon>icon_cloakfire</icon>
+</aug>
+
+	
+	<aug name="NC_PLAYER_ANAEROBIC">
+    	<statBoosts>
+			<statBoost name="canSuffocate">
+				<boostType>SET</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<value>false</value>
+				<priority>999</priority>
+			</statBoost>
+		</statBoosts>
+    </aug>
+
+	<aug name="NC_PLAYER_FIREPROOF">
+    	<statBoosts>
+			<statBoost name="canBurn">
+				<boostType>SET</boostType>
+				<shipTarget>ORIGINAL_SHIP</shipTarget>
+				<crewTarget>ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<value>false</value>
+				<priority>999</priority>
+			</statBoost>
+		</statBoosts>
+    </aug>
+
+	<aug name="NC_MIND_IMMUNITY">
+		<statBoosts>
+			<statBoost name="isTelepathic">
+				<boostType>SET</boostType>
+				<shipTarget>ALL</shipTarget>
+				<crewTarget>CURRENT_ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<value>true</value>
+				<priority>0</priority>
+			</statBoost>
+			<statBoost name="resistsMindControl">
+				<boostType>SET</boostType>
+				<shipTarget>ALL</shipTarget>
+				<crewTarget>CURRENT_ALLIES</crewTarget>
+				<droneTarget>CREW</droneTarget>
+				<value>true</value>
+				<priority>0</priority>
+			</statBoost>			
+		</statBoosts>
+    </aug>
+
+<aug name="NC_REPAIR_BOOST">
+	<statBoosts>
+		<statBoost name="repairSpeed">
+			<boostType>MULT</boostType>
+			<shipTarget>ORIGINAL_SHIP</shipTarget>
+			<crewTarget>ALLIES</crewTarget>
+			<droneTarget>ALL</droneTarget>
+			<amount>1.5</amount>
+			<priority>0</priority>
+		</statBoost>
+	</statBoosts>
+</aug>

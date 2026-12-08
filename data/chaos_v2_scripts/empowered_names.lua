@@ -104,12 +104,12 @@ end
 
 --If there's an augment, give it on sign.
 local NAME_ASSHOLE = {names={"ass", "asshole"}, lua=registerAssholeCode, message="All this time, and you still can't get his name right?  Maybe this will help...", description="Immersive education. :)"}
---todo a55 code, it doesn't do anything rn.  find how ars+ challenges do it.
+--todo a55 code, it doesn't do anything rn.  find how ars+ challenges do it.  Lua, give all enemy 3 stacks if they have <3 stacks.
 local NAME_A55H0L3 = {names={"a55", "a55h0l3"}, lua=NOOP, message="Since you're such a big, tough guy, you won't mind if all the other robots are too, right? :)", description="Triple drone boosters on enemy ships."}
 local NAME_NAI = {names={"nai", "naimeron"}, lua=registerNaiCode, message="I see.  Then you must desire... to suffer.", description="Max hull set to 15."}
 local NAME_TYRDEO = {names={"tyrdeo"}, lua=registerTyrdeoCode, onSign=onSignTyrdeo, message="I can trust you with this then, right?  I know we'd both be utterly devastated if anything were to happen to him.", description="Tyrdeo's bird joins your crew.  If it perishes, so do you."}
 local NAME_GNOME = {names={"chompski"}, onSign=onSignGnome, message="Oh, having fond memories of our previous dalliances are we? That can be arranged.", description="It's a little gnome!"}
-
+--lizzard
 nc.Names.EMPOWERED_NAMES = {NAME_A55H0L3, NAME_ASSHOLE, NAME_NAI, NAME_TYRDEO, NAME_GNOME}
 
 function Names.getNameDefinition(nameString)
@@ -126,7 +126,7 @@ end
 --Called once per run, when you sign your name on the initial contract.
 function Names.onSign(name)
     lwl.persistString("NC_SIGNATURE_NAME", name, false)
-    local empowered = nc.getNameDefinition(name)
+    local empowered = Names.getNameDefinition(name)
     if not empowered then return end
     if empowered.onSign then
         empowered.onSign()

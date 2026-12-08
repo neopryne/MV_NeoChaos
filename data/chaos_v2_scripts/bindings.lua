@@ -26,8 +26,7 @@ local TYPED_OBLIGATIONS = {{applicableTypes={"ALL"}, generatingFunction=NOOP},"D
 
 --
 local OBLIGATION_UNTYPED = {{name="Mandate of Madness", description="All crew on your ship are inflicted with the madness debuff (cannot use abilities).",
-     augment="NC_BANE_MADNESS", difficulty=3, lua=NOOP},
-    {}}
+     augment="NC_BANE_MADNESS", difficulty=3, lua=NOOP}}
     --[[ More impactful ones are rarer.
     fuel consumption up  9
     drones for fuel 15 also lua hard
