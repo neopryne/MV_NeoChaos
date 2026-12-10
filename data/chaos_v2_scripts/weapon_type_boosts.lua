@@ -1,5 +1,6 @@
 --[[
-Rounds down for fractional amounts.
+Numbers round mathematically, so .5 rounds up.
+fire/breach chance is integers but each is 10%.  So I have to calc then round to the lowest 10%
 
 This doesn't work for dynmaic applications, like "the weapon in my first weapon slot", or "-power for weapons with >11s cooldown"
 This version only checks what things should apply to once.  I guess I could give you an optional argument to enable checking every frame or something.
@@ -93,42 +94,31 @@ script.on_internal_event(Defines.InternalEvents.PROJECTILE_FIRE, function(proj, 
     end
 end, -99999)
 
---todo is this time stable?
-script.on_internal_event(Defines.InternalEvents.SHIP_LOOP, function(shipMgr)
-    local weaponSys = shipMgr.weaponSystem
-    --if weapon charge has changed since last tick, adjust it by mult.
-    --If weapon charge exceeds .second - addative, or set - addative, then set the weapon to fully charged.
-    --I don't think we can change cooldown.second on the fly, but should check in case it works to simplyfy things.
-    -- local cooldown = weapon.cooldown
-    -- if cooldown.first <= 0 or cooldown.second <= 0 or cooldown.first >= cooldown.second then
-    --     return
-    -- end
-end, -99999)
+--I can make forgemaster hover things work better, there's other things that do, put them here when I rmemeber.
+--Chaos emeralds that are just green crystals would be real easy, make them.  Can sprite change later.  super fast, nauter will find something to do with it.
+--  Rainbow mode is a sham!  It doesn't use lua to animate the chest at all!
 
 
 script.on_internal_event(Defines.InternalEvents.WEAPON_COOLDOWN_MOD, function(weapon, mod)
-    local weaponTable = weapon.table.modularWeapons
-    local installed = weaponTable.installed
-    if next(installed) == nil then
-        return Defines.Chain.CONTINUE, mod
+    --Get all set
+    --get all add
+    --Get all mult
+    if set then
+        mod = set
     end
-    if installed.charge then
-        mod = mod * 0.5 / math.max(weaponTable.origNumShots, 1)
-    end
-    if installed.cooldown then
-        mod = mod * 0.8
-    end
-    if installed.chain then
-        mod = mod * (1 - 0.15 * weaponTable.volleys)
-    end
-    return Defines.Chain.CONTINUE, mod
+    return Defines.Chain.CONTINUE, (mod + add) * mult
 end, -99999)
 
 script.on_internal_event(Defines.InternalEvents.DAMAGE_BEAM, function(shipMgr, _, location, damage, _, beamHit)
     if damage.bLockdown and beamHit == Defines.BeamHit.NEW_ROOM then
         local ship = shipMgr.ship
         local room = ship:GetSelectedRoomId(location.x, location.y, true)
-        ship:LockdownRoom(room, location)
+        --How will I know if this beam works by tiles or rooms?  I think I have to assume rooms.
+        --Either that, or I can set it for both and it will just work?
+        --Or the damage only has attributes if it should do damage, and I can scale off of that.  Ok it looks like that's the true thing, based on modhull.
+        --No, actually you just apply the damage onFire to the Damage of the projectile.  It takes care of it.
     end
     return Defines.Chain.CONTINUE, beamHit
 end, -99999)
+
+

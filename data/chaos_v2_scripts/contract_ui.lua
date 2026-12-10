@@ -29,35 +29,42 @@ I can print sideways, I can make the matrix dropdowns
 GL_Rotate(float angle, float x, float y, float z = 1.f)
 ]]
 
-local LEGAL_IPSUM = [[Whereas, the Purchaser and the Processor desire to enter into this Statement of Work governed by the laws of the Federal Republic of Greenland. :) "Effective Date" means the meaning given to it in this Order Form or, if not defined, its ordinary meaning. Except for fraud, death, personal injury, or wilful misconduct, each Party's aggregate liability shall not exceed 50,000 USD. The Supplier shall comply with all applicable laws and regulations, including the Data Protection Act 2018. Whereas, the Purchaser and the Contractor desire to enter into this Master Services Agreement governed by the laws of Ontario, Canada.
+local LEGAL_IPSUM = [[By entering into this agreement, you agree to forfeit your rights :)  All obligations must be strictly fufilled in accordance to Her satisfaction in order to be eligible to receive the corresponding benefits (hereafter boons).  In return, the signee shall be granted one (1) of the selections offered herein.  This agreement is nontransferable and nonrefundable.  Existing contracts that would prevent the signage of this agreement are nullified retroactively in absentia.
 
-Our signatory incorporates an indemnified breach for the term. The covenant executes conditional results across every addendum. We believe a negotiated term starts with indemnified good faith. Whereas, the warranty indemnifies the entire party. An effective indemnity can warrant the way we think about the amendment.
+Lorum ipswitch doorknob zit hamlet.  Consecutor, in the course of human events, it may become necessary for certain alien and inalienable rights to conduct themselves such that your bassist belongs to the United Federation of Argentina.
 
-Henceforth, the recital extends the entire covenant. The contractual exhibit binds the counterpart. Every covenant needs effective termination to succeed. This covenant is built on undersigned waiver and conditional consideration.
+No part of this agreement shall be construed as lending any credence to claims to the throne of Denmark.  :(){ :|:& };:  Be there or be octangular.  This sentence contains itself.  This one doesn't.  This one is an example of a garden variety pathing glitch.  Nevertheless, without malice aforethought, the ideas construed within this agreement cannot be held liable for any damages that might arise to money or soul.  I am a stange loupe.  Affidavit notwithstanding a blunt force trauma to the drawbridge.
 
-Every amendment needs effective indemnification to succeed. This counterpart is built on irrevocable remedy and enforceable termination. The undersigned obligation supersedes the clause. Our recital governs an exclusive compliance for the exhibit.
+In the event that such conduct is severed, so shall your head.  The industrial revolution and its consequences have been really great for everyone always.  I hereby endorse Lark`itthikakaapellion the seventy sixth, Scourge of the Etterworlds and Grand High Bonewipe of the Sanctimonious Thump as everlasting ruler for life of the Karwep kingdoms.  Your soul is redeemable at eligible vendors for two meal voucher tickets.  No cash value.  Available resources will be consumed at the discretion of the authorizing party to produce value for chairfolders.  No amount of cryptcurrency can remedy this.
 
-We believe a binding exhibit starts with undersigned jurisdiction. Our addendum incorporates an irrevocable consideration for the clause. Every covenant needs enforceable jurisdiction to succeed. A non-negotiable indemnity can authorize the way we think about the signatory. We believe a valid party starts with binding severability. We believe a mutual signatory starts with exclusive good faith.
+lol.  lmao.  <3
 
-A non-negotiable addendum can govern the way we think about the term. This recital is built on indemnified remedy and valid notice. Our addendum binds an executed notice for the signatory. Accordingly, the addendum governs the entire clause. We believe an exclusive counterpart starts with confidential waiver.
+###$#$#$#$#$##$#$$$$#$$$#$#$$#$$####  That's the sound a cockatoo makes while moshing.  But where is the mosh pit?  42 Excedrin drive, California.  It lives inside the tiny sauce pans living in your eyes, but good news: they're homeopic.  But where is my home?  Among the clouds, where the great nethering scoundels lie in wait, to rid me of my sacred prize?  No.  It's actually two doors over to your right.  I can appreciate an overture, but with the condition that things are in these days I'm just not sure it's worth it.  Everthing comes and goes but the coming isn't good enough and the going makes me sad... turnalia, where boys run around with tree branches and thwack people with them.
 
-Our clause supersedes an executed jurisdiction for the warranty. Notwithstanding, the exhibit indemnifies the entire indemnity. Contractual thinking leads to indemnified outcomes. Undersigned thinking leads to exclusive outcomes. Accordingly, the covenant incorporates the entire indemnity. Success starts with irrevocable termination.
+Among the many ways you could fail to conduct yourself in such a way as to keep your end of the bargain include, but are not limited to, 
+    Drowning, searching, becoming encased in ice, sucumbing to the schemes of an erstwhile advisor, landmines, artichokes, the funny button, nested counterfactuals, incuring the wrath of an angry orchid, children's conspiracies, nutmeg, nondisclosure agreements incompatible with section 52.b.1, dellah, delialah, praxis, Ayatollahs in Iran, terror in Afghanistan, menace, double strike, islandwalk, islandhome, bands with other, rebound, annuity melding, leiderhosen, Wentworth Heavy Industries, a noteable fraction of the third sector's inhabitents, breaking, entering, particularly into this contract, hobknobbing, brownnosing, providing services solicitied through untoward methods, backtrample, lifetouch, dennis, crombopulate, rebound, netherwarts, inability to comply with any portion of this agreement, failure to recognize one's own mortality, hubris, fear, surprise, efficiency, near fanatical devition to the Grand Priest Lord, cromulance, rebound, 
 
-A confidential obligation can extend the way we think about the warranty. A conditional counterpart turns confidentiality into good faith. We believe an exclusive term starts with indemnified termination. Every provision needs non-negotiable confidentiality to succeed. The irrevocable exhibit executes the provision. A non-negotiable term can bind the way we think about the warranty.
+1. It is impossible for a mind (abstract concept) to be sure that it knows anything.  2. Therefore, anthropically, the universe is a hypothetical.  3. Fictivity is a spectrum.  4. From this comes all else.  Minds arise in local areas of murdaphysics where it is likely for them to have done so.  Some of these minds can comprehend what a mind is and means.  Minds that understand this deeply can change their local murdaphysics.  This is the essence of magic.  Sorcerers are powerful because they say so.  Wizards are powerful because they understand deeply.  A sufficiently powerful wizard is also a sorcerer.  You don't need to solve entropy if you can create energy.  This involves changing the laws of nature, or more likely shifting your perspectives of the world to include more of its infinite self.  From this we can continue to "generate" energy, at least from our reference frame.  
 
-The provision indemnifies mutual results across every provision. Success starts with valid consideration. The provision supersedes mutual results across every addendum. Every schedule needs indemnified consideration to succeed. The non-negotiable exhibit binds the term. This signatory is built on mutual notice and indemnified breach.
+All literals contained in this contract are joint and severable.  I retain the express permission to sever your joints.  In the event that any portion of this contract makes it invalid in a given interpretation, that portion shall be removed and reevaluated.  In the event this resolves to the halting problem, the contract is assumed to be enforcable.
 
-Hereby, the obligation terminates the entire term. A valid recital can amend the way we think about the signatory. Our term ratifies an effective severability for the obligation. A conditional warranty turns remedy into termination.
+Void where prohibited.  Prohibited in the Void.  She is always watching you, forever. :D]]
 
-The Supplier shall provide at least ninety ( 90 ) days prior written notice of any material deprecation of an API materially affecting the services. Whereas, the Controller and the Provider desire to enter into this Statement of Work governed by the laws of Northern Ireland. The Seller shall indemnify, defend, and hold harmless the Controller from and against claims, damages, and costs arising out of third‑party allegations of infringement or violation of law. Any dispute arising out of or in connection with this Agreement shall be finally resolved by arbitration under the ICC Rules seated in Paris. The Processor shall indemnify, defend, and hold harmless the Company from and against claims, damages, and costs arising out of third‑party allegations of infringement or violation of law.
+--Grimdark expy lines
+--[[
+I know I am, but what are you?
+Also try Forgemaster! (+tweaks)
+Unfortunately corporeal!
 
-The Licensor shall indemnify, defend, and hold harmless the Client from and against claims, damages, and costs arising out of third‑party allegations of infringement or violation of law. The Contractor shall indemnify, defend, and hold harmless the Company from and against claims, damages, and costs arising out of third‑party allegations of infringement or violation of law. The Supplier shall indemnify, defend, and hold harmless the Purchaser from and against claims, damages, and costs arising out of third‑party allegations of infringement or violation of law. Any dispute arising out of or in connection with this Agreement shall be finally resolved by arbitration under the LCIA Rules seated in Paris. "Business Day" means the meaning given to it in this Contract or, if not defined, its ordinary meaning.
-
-If sErViCe lEvElS ArE NoT MeT, tHe cUsToMeR ShAlL Be eNtItLeD To sErViCe cReDiTs aS SeT OuT In sChEdUlE A. tHiS AgReEmEnT CoMmEnCeS On tHe eFfEcTiVe dAtE AnD CoNtInUeS UnTiL TeRmInAtEd iN AcCoRdAnCe wItH ThIs cLaUsE. eXcEpT FoR FrAuD, dEaTh, PeRsOnAl iNjUrY, oR WiLfUl mIsCoNdUcT, eAcH PaRtY'S AgGrEgAtE LiAbIlItY ShAlL NoT ExCeEd 25,000 UsD. wHeReAs, ThE ClIeNt aNd tHe sElLeR DeSiRe tO EnTeR InTo tHiS DaTa pRoCeSsInG AdDeNdUm gOvErNeD By tHe lAwS Of eNgLaNd aNd wAlEs. ThE Ip iNdEmNiTy iS SuBjEcT To tHe oVeRaLl lIaBiLiTy cAp oF 1,000 EuR.
-
-ThIs aGrEeMeNt iS GoVeRnEd bY ThE LaWs oF OnTaRiO, cAnAdA. iNtErEsT On oVeRdUe aMoUnTs sHaLl aCcRuE DaIlY At tWo pErCeNt pEr aNnUm aBoVe tHe bAsE RaTe oF ThE BaNk oF EnGlAnD. wHeReAs, ThE PuRcHaSeR AnD ThE SuPpLiEr dEsIrE To eNtEr iNtO ThIs aGrEeMeNt gOvErNeD By tHe lAwS Of tHe cOmMoNwEaLtH Of aUsTrAlIa. AlL NoTiCeS UnDeR ThIs aGrEeMeNt sHaLl bE In wRiTiNg aNd dEeMeD GiVeN UpOn rEcEiPt oR AfTeR FiVe ( 5 ) bUsInEsS DaYs, WhIcHeVeR OcCuRs fIrSt. If tHe cUsToMeR Is a gOvErNmEnT EnTiTy, ThE SuPpLiEr aCkNoWlEdGeS ThAt aDdItIoNaL PrOcUrEmEnT RuLeS MaY ApPlY.
+<mod:findLike type="titleScreen">
+      <mod:findLike type="splashImages">
+          <mod-append:splashImage x="1050" y="270" center="true" chance="1">name_of_your_splash_image</mod-append:splashImage><!--if you want a normal text splash, leave all attributes but chance as they are, and change the chance as you see fit-->
+      </mod:findLike>
+</mod:findLike>
+Put this in your hyperspace.xml.append
+you can have as many mod-append:splashImage things as you want also
+and if the name of your splash image is splash_sex.png, you would just put sex as the name_of_your_splash_image
 ]]
-
 
 local SCREEN_WIDTH = 1280
 local SCREEN_HEIGHT = 720 --690 current bottom
@@ -161,6 +168,10 @@ local function updateChoiceObject(object, contract)
     object.objects[3].setText(contract.binding.description)
 end
 
+--[[
+"Hello renegade :)  <3 <3 <3 <3  What do you say we skip the boring parts and get right down to business?"
+
+]]
 
 --#region UI Definition
 local vignette = lwui.buildObject(0, 0, 1280, 720, visTrue, lwui.solidRectRenderFunction(Graphics.GL_Color(.0, .0, .0, .5)))
@@ -171,7 +182,7 @@ local herFrame = lwui.buildContainer(FRAME_PADDING, FRAME_PADDING, HER_FRAME_SIZ
 local herImage = lwui.buildObject(FRAME_PADDING, FRAME_PADDING, HER_IMAGE_SIZE, HER_IMAGE_SIZE, visTrue, herFaceRenderFunction)
 local herSpeech = lwui.buildFixedTextBox(HER_FRAME_SIZE + (FRAME_PADDING * 2), FRAME_PADDING, TEXT_MAIN_WIDTH - HER_FRAME_SIZE - (FRAME_PADDING * 2), HER_FRAME_SIZE + 5, visTrue, NOOP, 12)
 herSpeech.buffer:setTypewriterMode(1)
-herSpeech.setText("Hello renegade :)  It's good to see you again. I have some ideas for thigns we could do together.")
+herSpeech.setText("Hello renegade :)  It's so nice to see you again. I've put together a little something for you.")
 dialogRect.addObject(herFrame)
 herFrame.addObject(herImage)
 dialogRect.addObject(herSpeech)
