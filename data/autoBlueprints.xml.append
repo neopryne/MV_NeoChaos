@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<mod:findName type="blueprintList" name="LIST_CREW_CRYSTAL">
+    <mod-append:name>nc_chaos_emerald</mod-append:name>
+</mod:findName>
+
+<mod:findName type="blueprintList" name="LIST_CREW_ELITE">
+    <mod-append:name>nc_chaos_emerald</mod-append:name>
+</mod:findName>
+	
+<mod:findName type="blueprintList" name="LIST_CREW_ELITE_FIRE">
+    <mod-append:name>nc_chaos_emerald</mod-append:name>
+</mod:findName>	
+
+<mod:findName type="blueprintList" name="LIST_CREW_ELITE_RHYME">
+    <mod-append:name>nc_chaos_emerald</mod-append:name>
+</mod:findName>	
+
+<mod:findName type="blueprintList" name="LIST_CREW_MADNESS_IMMUNE">
+    <mod-append:name>nc_chaos_emerald</mod-append:name>
+</mod:findName>	

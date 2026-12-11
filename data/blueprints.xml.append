@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<crewBlueprint name="nc_chaos_emerald">
+    <desc>Created by a disgruntled engineer, these modified crystals have the ability to warp time itself.</desc>
+    <title>Chaos Emerald</title>
+    <short>Emerald</short>
+    <cost>100</cost>
+    <bp>2</bp>
+    <rarity>0</rarity>
+    <powerList>
+        <power>Inherited Crystal stats: Reduced suffocation damage, 125 max health, 0.8x combat damage.</power>
+        <power>Two active abilities, with one charge each: lock down a room for 12 seconds and speed up or slow down time for the duration.</power>
+        <power>Immune to madness.</power>
+    </powerList>
+</crewBlueprint>

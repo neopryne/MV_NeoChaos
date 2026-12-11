@@ -46,7 +46,7 @@ Among the many ways you could fail to conduct yourself in such a way as to keep 
 
 1. It is impossible for a mind (abstract concept) to be sure that it knows anything.  2. Therefore, anthropically, the universe is a hypothetical.  3. Fictivity is a spectrum.  4. From this comes all else.  Minds arise in local areas of murdaphysics where it is likely for them to have done so.  Some of these minds can comprehend what a mind is and means.  Minds that understand this deeply can change their local murdaphysics.  This is the essence of magic.  Sorcerers are powerful because they say so.  Wizards are powerful because they understand deeply.  A sufficiently powerful wizard is also a sorcerer.  You don't need to solve entropy if you can create energy.  This involves changing the laws of nature, or more likely shifting your perspectives of the world to include more of its infinite self.  From this we can continue to "generate" energy, at least from our reference frame.  
 
-All literals contained in this contract are joint and severable.  I retain the express permission to sever your joints.  In the event that any portion of this contract makes it invalid in a given interpretation, that portion shall be removed and reevaluated.  In the event this resolves to the halting problem, the contract is assumed to be enforcable.
+All literals contained in this contract are joint and severable.  I retain express permission to sever your joints.  In the event that any portion of this contract makes it invalid in a given interpretation, that portion shall be removed and reevaluated.  In the event this resolves to the halting problem, the contract is assumed to be enforcable.
 
 Void where prohibited.  Prohibited in the Void.  She is always watching you, forever. :D]]
 
@@ -67,7 +67,7 @@ and if the name of your splash image is splash_sex.png, you would just put sex a
 ]]
 
 local SCREEN_WIDTH = 1280
-local SCREEN_HEIGHT = 720 --690 current bottom
+local SCREEN_HEIGHT = 720
 
 local side_padding = 210
 local top_padding = 10

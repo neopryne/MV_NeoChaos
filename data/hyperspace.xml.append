@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<events>
+    <variable name="addon_neo_chaos_enabled" op="set" val="1"/>
+</events>
+
 <FTL>
 	<mod:findLike type="scripts">
 		<mod-append:script>data/chaos_v2_scripts/init.lua</mod-append:script>
@@ -9,10 +13,94 @@
 		<mod-append:script>data/chaos_v2_scripts/contract_terms.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/signature.lua</mod-append:script>
 		<mod-append:script>data/chaos_v2_scripts/contract_ui.lua</mod-append:script>
+		<mod-append:script>data/chaos_v2_scripts/chaos_emeralds.lua</mod-append:script>
 	</mod:findLike>
 </FTL>
 
 <customTextStyle enabled="true"/>
+
+<mod:findLike type="crew" limit="1">
+	<mod-append:race name="nc_chaos_emerald">
+		<maxHealth>125</maxHealth>
+		<damageMultiplier>0.8</damageMultiplier>
+		<suffocationModifier>0.5</suffocationModifier>
+		<animBase>rock</animBase>
+		<deathSounds>
+			<deathSound>crystalDeath</deathSound>
+		</deathSounds>
+		<shootingSounds>
+			<shootingSound>rockThrow1</shootingSound>
+			<shootingSound>rockThrow2</shootingSound>
+			<shootingSound>rockThrow3</shootingSound>
+		</shootingSounds>
+		<shootingSounds>
+			<shootingSound>rockThrow1</shootingSound>
+			<shootingSound>rockThrow2</shootingSound>
+			<shootingSound>rockThrow3</shootingSound>
+		</shootingSounds>
+		<repairSounds animSoundFrame="5">
+		  <repairSound>rockThud1</repairSound>
+		  <repairSound>rockThud2</repairSound>
+		  <repairSound>rockThud3</repairSound>
+		</repairSounds>
+		<powerEffect>
+			<name>nc_chaos_emerald_flockdown</name>
+			<cooldown>10</cooldown>
+			<jumpCooldown>full</jumpCooldown>
+			<req>
+				<minHealth>20</minHealth>
+			</req>
+			<req type="enemy">
+				<maxHealth>115</maxHealth>
+			</req>
+			<powerSounds>
+				<powerSound>lockdown1</powerSound>
+				<powerSound>lockdown2</powerSound>  
+			</powerSounds>
+			<buttonText>FLOCKDOWN</buttonText>
+			<tooltip>[Charges: 1  HP: -10]
+				Locks down the occupied room for 12 seconds and speeds up the room for the duration of the lockdown.
+			</tooltip>
+			<cooldownColor r="255" g="0" b="0" />
+			<powerCharges>1</powerCharges>
+			<initialCharges>1</initialCharges>
+			<chargesPerJump>1</chargesPerJump>
+			<selfHealth>-10</selfHealth>
+			<temporaryEffect>
+				<duration>12</duration>
+				<cooldownColor r="252" g="188" b="0188" />
+			</temporaryEffect>
+		</powerEffect>
+		<powerEffect>
+			<name>nc_chaos_emerald_slockdown</name>
+			<cooldown>10</cooldown>
+			<jumpCooldown>full</jumpCooldown>
+			<req>
+				<minHealth>20</minHealth>
+			</req>
+			<req type="enemy">
+				<maxHealth>115</maxHealth>
+			</req>
+			<powerSounds>
+				<powerSound>lockdown1</powerSound>
+				<powerSound>lockdown2</powerSound>  
+			</powerSounds>
+			<buttonText>SLOCKDOWN</buttonText>
+			<tooltip>[Charges: 1  HP: -10]
+				Locks down the occupied room for 12 seconds and slows down the room for the duration of the lockdown.
+			</tooltip>
+			<cooldownColor r="0" g="255" b="255" />
+			<powerCharges>1</powerCharges>
+			<initialCharges>1</initialCharges>
+			<chargesPerJump>1</chargesPerJump>
+			<selfHealth>-10</selfHealth>
+			<temporaryEffect>
+				<duration>6</duration>
+				<cooldownColor r="188" g="252" b="252" />
+			</temporaryEffect>
+		</powerEffect>
+	</mod-append:race>
+</mod:findLike>
 
 
 <aug name="EXAMPLE_AUG">
