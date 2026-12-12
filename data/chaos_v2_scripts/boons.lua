@@ -13,6 +13,41 @@ Boons.AvailableBoons = {}
 local AvailableBoons = Boons.AvailableBoons
 --Some boons you can get multiple times, others you can't.  Try Make all augments stackable.
 
+--Any lua here is a generating function to search for the given type of weapon, that takes the index of the WEAPON_TYPE.
+--There are no boons with negative numbers.  When I port this to bindings I'll have to do sign extraction.
+--I don't think I can do these with augments, actually.
+local function generateGeneratingFunction(baseFunction)
+    
+end
+
+
+local TYPED_BOON_TEMPLATES = {
+    {description="Your %s weapons charge %n% faster.", lua=function(index)
+        local type = lwl.WEAPON_TYPES[index]
+
+    end, onSign=function ()
+        
+    end}
+}
+local TYPED_BOONS = {}
+
+local function generateTypedBoons()
+    for _,template in ipairs(TYPED_BOON_TEMPLATES) do
+        for _,weaponType in ipairs(lwl.WEAPON_TYPES) do
+            local boon = {description=string.format(template.description, weaponType.friendlyName), types={weaponType.index}}
+            if template.lua then
+                boon.lua = template.lua(weaponType.index)
+            end
+            if template.augment then
+                boon.augment = string.format(template.augment, weaponType.internalName)
+            end
+            table.insert(TYPED_BOONS, boon)
+        end
+    end
+end
+
+
+
 
     --[[ boons typed:
         faster charge
@@ -27,12 +62,13 @@ local AvailableBoons = Boons.AvailableBoons
         1 
         2
         3
-    Mind control immunity 16
+    Mind control immunity 16 --mind clouder
     stun resist
         50% addative: 2
-    suffocation immunity 8
+    suffocation immunity 8 --some lab upgrade
     fire immunity 6
-
+LOCKED_GLOBAL_TELEPORT
+--All of Corby's Boons.
     ]]
 
 --If there's an augment, give it on sign.

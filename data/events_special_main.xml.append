@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<event name="HER_CONTRACT_CLICKED">
+	<text>When your eyes recover, you bear a glowing mark upon your hand. With your contract signed, you return to the ship.</text>
+</event>
+
+<mod:findName type="event" name="START_BEACON_PREP_LOAD" limit="1">
+	<mod-append:backgroundObject name="HER_CONTRACT_CRACK">
+		<layer z="0">background</layer>
+		<spawnArea x="1208" y="390" w="0" h="0" center="true"/>
+		<anim>her_crack</anim>
+		<hoverAnim>her_crack_hover</hoverAnim>
+		<inactiveAnim hide="true"/>
+		<tooltip>Enter into...</tooltip>
+		<clickAction>
+			<event load="HER_CONTRACT_CLICKED"/>
+			<destroy/>
+		</clickAction>
+	</mod-append:backgroundObject>
+</mod:findName>

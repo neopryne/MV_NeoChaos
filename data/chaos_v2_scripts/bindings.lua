@@ -38,11 +38,13 @@ local OBLIGATION_UNTYPED = {{name="Mandate of Madness", description="All crew on
     Evasion down 15% 7
     Crew take 15% more damage from all sources 3
     Crew take 75% more damage from all sources 24
-    Fleet doubled for one jump every sector 5
+    Fleet doubled for one jump every sector 5 --This is lua
         two 10
         three 20
+    Leave out difficulty for now, and add that later.
 
     Typed obligations will be generated from a list, with copied created for each applicable weapon type.
+    This should also never give you a binding that prevents you from using one of your starting weapon types, as this means you just won't take those.
 
     ]]
 

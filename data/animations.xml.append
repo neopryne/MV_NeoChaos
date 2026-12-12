@@ -1,5 +1,20 @@
-<animSheet name="nc_chaos_emerald" w="350" h="455" fw="35" fh="35">people/nc_chaos_emerald_base.png</animSheet>
+<?xml version="1.0" encoding="UTF-8"?>
 
+<animSheet name="her_crack" w="30" h="30" fw="30" fh="30">icons/her_crack.png</animSheet>
+<anim name="her_crack">
+	<sheet>her_crack</sheet>
+	<desc length="1" x="0" y="0" />
+	<time>1</time>
+</anim>
+<animSheet name="her_crack_hover" w="30" h="30" fw="30" fh="30">icons/her_crack_hover.png</animSheet>
+<anim name="her_crack_hover">
+	<sheet>her_crack_hover</sheet>
+	<desc length="1" x="0" y="0" />
+	<time>1</time>
+</anim>
+
+
+<animSheet name="nc_chaos_emerald" w="350" h="455" fw="35" fh="35">people/nc_chaos_emerald_base.png</animSheet>
 <anim name="nc_chaos_emerald_clone">
 	<sheet>nc_chaos_emerald</sheet>
 	<desc length="6" x="0" y="2" />
